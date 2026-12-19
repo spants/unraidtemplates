@@ -22,7 +22,7 @@ This is the official BETA Version 2 Docker release from the NodeRed team - I jus
   <Category>HomeAutomation:</Category>
   <WebUI>http://[IP]:[PORT:1880]</WebUI>
   <TemplateURL/>
-  <Icon>https://nodered.org/about/resources/media/node-red-icon.png</Icon>
+  <Icon>https://raw.githubusercontent.com/spants/unraidtemplates/master/images/shared-node-red-icon-icon.png</Icon>
   <ExtraParams></ExtraParams>
   <PostArgs/>
   <CPUset/>
