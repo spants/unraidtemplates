@@ -28,7 +28,7 @@
   <Category>HomeAutomation:</Category>
   <WebUI>http://mqtt.org/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/spants/unraidtemplates/master/Spants/MQTT.xml</TemplateURL>
-  <Icon>http://i.imgur.com/Cc9Jkcr.png</Icon>
+  <Icon>https://raw.githubusercontent.com/spants/unraidtemplates/master/images/mqtt-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>

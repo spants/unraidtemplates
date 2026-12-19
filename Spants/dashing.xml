@@ -56,5 +56,5 @@
   </Data>
   <WebUI>http://[IP]:[PORT:3030]</WebUI>
   <Banner>http://i.imgur.com/qtYkC6Wl.png</Banner>
-  <Icon>http://i.imgur.com/qtYkC6Wl.png</Icon>
+  <Icon>https://raw.githubusercontent.com/spants/unraidtemplates/master/images/dashing-icon.jpg</Icon>
 </Container>

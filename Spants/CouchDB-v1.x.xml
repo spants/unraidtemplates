@@ -37,5 +37,5 @@
 </Data>
 <WebUI>http://[IP]:[PORT:5984]/_utils</WebUI>
 <Banner>https://couchdb.apache.org/image/couch@2x.png</Banner>
-<Icon>https://couchdb.apache.org/image/couch@2x.png</Icon>
+<Icon>https://raw.githubusercontent.com/spants/unraidtemplates/master/images/shared-couch-2x-icon.png</Icon>
 </Container>
